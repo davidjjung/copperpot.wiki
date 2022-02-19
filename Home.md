@@ -4,6 +4,6 @@
 
 ### Table of Contents
 * [Getting to Know the Copper Pot](https://github.com/davidjjung/copperpot/wiki/Copper-Pot)
-* [Food Items](https://github.com/davidjjung/copperpot/wiki/Items-and-Blocks)
-* [Miscellaneous](https://github.com/davidjjung/copperpot/wiki/Technical-Details)
+* [Mod Contents](https://github.com/davidjjung/copperpot/wiki/Items-and-Blocks)
+* [Modpack/Datapack Utilities](https://github.com/davidjjung/copperpot/wiki/Technical-Details)
 * [???](https://github.com/davidjjung/copperpot/wiki/Upcoming-Content)
