@@ -1,5 +1,5 @@
 # What is the Copper Pot?
-**This little guy!** ![](https://cdn.discordapp.com/attachments/526150195873054731/943658952367943690/copper_pot_block_2.png)
+**This little guy!** ![](https://cdn.discordapp.com/attachments/526150195873054731/944622153637171220/copper_pot_block_1.png)
 
 The Copper Pot is meant to serve as a quirky utility item, and holds various trade-offs relative to the [Cooking Pot](https://github.com/vectorwing/FarmersDelight/wiki/Cooking-Pot) from [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight). It also needs a heat source (specifically blocks within the tag `farmersdelight:heat_sources`) in order to properly function. Like their real-life counterparts, their ability to evenly and quickly heat things makes them a specialty in the kitchen.
 
