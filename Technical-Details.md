@@ -1,4 +1,4 @@
-## Config ![](https://cdn.discordapp.com/attachments/526150195873054731/944608067251744838/enchanted_book.png)
+## Config 🧱
 
 Some aspects of this mod are configurable, to ensure that modpack makers and individual players can exercise some amount of control over the wacky little minutiae present within. The config can be accessed via the `copperpot-common.toml` file in the `configs` folder for your Minecraft instance. For now, we have:
 * Lists of status effects that each seasonal agar will extend upon consumption
