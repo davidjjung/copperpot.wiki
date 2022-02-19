@@ -3,7 +3,7 @@
 
 The Copper Pot is meant to serve as a quirky utility item, and holds various trade-offs relative to the [Cooking Pot](https://github.com/vectorwing/FarmersDelight/wiki/Cooking-Pot) from [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight). It also needs a heat source (specifically blocks within the tag `farmersdelight:heat_sources`) in order to properly function. Like their real-life counterparts, their ability to evenly and quickly heat things makes them a specialty in the kitchen.
 
-## Attributes 🧣
+## Attributes ![](https://cdn.discordapp.com/attachments/526150195873054731/944624828546162778/writable_book.png)
 ### Crafty
 Intuitively enough, the pot is crafted with copper ingots, bricks, and a stone shovel. Note that unlike the cooking pot, it is not assumed to have water in its recipes. This makes it a relatively difficult endeavor to cook traditional soups/stews, but enables access to wholly new items.
 
@@ -19,7 +19,7 @@ The copper pot is a bit smaller than the cooking pot. (But it still has a lot of
 ### Conductive
 The copper pot's cooking can be toggled with a redstone signal. Using a redstone clock, you can ensure that a certain recipe's status effect will remain activated in the pot's radius indefinitely.
 
-## Leaching 🌬
+## Leaching ![](https://cdn.discordapp.com/attachments/526150195873054731/944627250349899786/poison.png)
 ### Effects Abound
 When making certain acidic types of recipes, copper pots may leach toxic compounds into what they're cooking. This is roughly translated into the mod by having many different recipes cause entities in the surrounding area to acquire certain status effects while the pot is active. This can prove very useful for trapping other players using redstone contraptions, as well as giving mobs certain status effects. With enough work, you can crudely mimic the benefits of a beacon across your entire base!
 
