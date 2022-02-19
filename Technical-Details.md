@@ -1,4 +1,4 @@
-## Config 🧱
+## Config ![](https://cdn.discordapp.com/attachments/526150195873054731/944624529068675102/enchanted_book.png)
 
 Some aspects of this mod are configurable, to ensure that modpack makers and individual players can exercise some amount of control over the wacky little minutiae present within. The config can be accessed via the `copperpot-common.toml` file in the `configs` folder for your Minecraft instance. For now, we have:
 * Lists of status effects that each seasonal agar will extend upon consumption
@@ -7,7 +7,7 @@ Some aspects of this mod are configurable, to ensure that modpack makers and ind
 
 More configurable features are sure to arrive in the future!
 
-## Adding Custom Recipes ![](https://cdn.discordapp.com/attachments/526150195873054731/944494789032833045/writable_book.png)
+## Adding Custom Recipes ![](https://cdn.discordapp.com/attachments/526150195873054731/944624828546162778/writable_book.png)
 A copper pot recipe has three ingredient slots, a container slot, and a single status effect instance attached.
 
 Custom recipes can be implemented via datapacks. Let's look at an example from Copper Pot:
