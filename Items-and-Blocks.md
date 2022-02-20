@@ -25,7 +25,27 @@ Fragrant Pork Sandwich, Spiced Apple Jam
 (wait dang, I removed maple bacon fudge and adzuki paste so these are all that's left lol)
 
 ## Oddballs
-Creeping Yogurt, Sourdough, Mooncake, Guardian Puffcake, Royal Jelly, Baked Alaska Slice
+### Sourdough
+When consumed, the player is cleared of all status effects, and summons tamed creepies (from [Savage & Ravage](https://www.curseforge.com/minecraft/mc-mods/savage-and-ravage)) around themselves. Each creepie will be imbued with one effect according to whatever the player had.
+ * Ex) If somebody consumes sourdough with Mining Fatigue, Wither, and Speed III, they will summon three creepies, each with one of the effects.
+
+### Creeping Yogurt
+An explosion will occur at the player's location upon consumption, rocketing them upwards and forwards at a somewhat risky trajectory. The more active effects the player possesses at a given time, the larger the consequence. The player is also cleared of all effects; those will be left behind in a little cloud where the player blasted off.
+* Fun fact: consuming sourdough or creeping yogurt makes a relatively unexpected noise. I cannot legally advise you to take advantage of this around other players in order to cause chaos.
+
+### Mooncake
+The player acquires the Harmony effect; the duration of this is determined by the phase of the moon, as well as the time of day. The closer to midnight and a full moon the mooncake is eaten, the duration will be.
+
+### Guardian Puffcake
+If the player is "wet" in some capacity (usually by standing in rain, water, or a bubble column), they are healed for x hearts depending on how many negative status effects they possess at the time. This can be particularly useful when conquering ocean monuments, and, well, other use cases may be in short order, eheh.
+
+### Royal Jelly
+If the player is poisoned, eating a royal jelly will revert it to Regeneration I (regardless of the original Poison level), albeit with a shorter duration.
+
+Alternatively, if this is fed to a bee, it will acquire Absorption, Speed, and Resistance, as well as regaining its stinger if it happened to be missing it. Royal jelly will also reduce the amount of time required to grow baby bees by a large amount.
+
+***
+*(For info on Baked Alaska slices, check out the entry on the Baked Alaska.)*
 
 # Blocks
 Meringue Blocks
