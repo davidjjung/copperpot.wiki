@@ -17,7 +17,7 @@ Big thanks to **[Nary](https://twitter.com/Narynotnarold)** for major texture ov
 
 Kudos to GKOliver, Jsburg, Cappin, and bl4ckscor3 for helping with coding troubles.
 
-An extra thanks to GracefulLion, splet, and dannyk11 for support during development. Our humanity may yet be found...
+An extra thanks to GracefulLion, splet, and dannyk11 for support during development.
 
 ### Translators
 | Name | Language |
